@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lions FC | Login</title>
+  <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+
+  <div class="auth-container">
+    <div class="form-box login-box" id="loginBox">
+      <h2>Login</h2>
+
+      <form id="loginForm">
+        <div class="input-group">
+          <input type="email" required />
+          <label>Email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="password" required />
+          <label>Password</label>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+
+        <p class="toggle-text">
+          Don’t have an account?
+          <a href="#" id="showSignup">Sign up</a>
+        </p>
+      </form>
+    </div>
+
+    <div class="form-box signup-box" id="signupBox">
+      <h2>Sign Up</h2>
+
+      <form id="signupForm">
+        <div class="input-group">
+          <input type="text" required />
+          <label>Full Name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" required />
+          <label>Email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="password" required />
+          <label>Password</label>
+        </div>
+
+        <button type="submit" class="btn">Create Account</button>
+
+        <p class="toggle-text">
+          Already have an account?
+          <a href="#" id="showLogin">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

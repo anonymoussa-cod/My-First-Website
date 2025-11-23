@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lions FC | Official Website</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <!-- HEADER + NAVBAR + HERO -->
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="nav-left">
+        <img src="/assets/icons/ClubIcon.png" alt="Lions FC Logo" class="logo" />
+        <span class="club-name">Lions FC</span>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#starting11">Starting 11</a></li>
+        <li><a href="#players">Squad</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#history">History</a></li>
+        <li>
+            <a href="auth.html" class="btn primary nav-login-btn">Login</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Lions FC</h1>
+        <p>The pride of the city. One club, one family.</p>
+
+        <div class="hero-match">
+          <span class="match-label">Next Match</span>
+          <span class="match-info">Lions FC vs Eagles United</span>
+          <span class="match-date">Saturday, 20:45</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn primary" id="buyTicketBtn">Buy Tickets</button>
+          <button class="btn outline">Visit Store</button>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- STATS SECTION -->
+    <section id="stats" class="section stats">
+      <div class="section-header">
+        <h2>Club Achievements</h2>
+        <p>Our legacy in numbers.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-label">League Titles</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">National Cups</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Super Cups</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" data-target="25">0</span>
+          <span class="stat-label">Derby Wins</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STARTING 11 SECTION -->
+    <section id="starting11" class="section starting-11">
+      <div class="section-header">
+        <h2>Starting 11 - Upcoming Match</h2>
+        <p>The chosen lineup for the next game.</p>
+      </div>
+
+      <div class="starting-grid" id="startingGrid">
+        <!-- JS will render starting XI cards -->
+      </div>
+    </section>
+
+    <!-- PLAYERS SECTION -->
+    <section id="players" class="section players">
+      <div class="section-header">
+        <h2>First Team Squad</h2>
+        <p>Meet the players representing Lions FC.</p>
+      </div>
+
+      <div class="player-grid" id="playerGrid">
+        <!-- JS will render full squad cards -->
+      </div>
+    </section>
+
+    <!-- NEWS SECTION -->
+    <section id="news" class="section news">
+      <div class="section-header">
+        <h2>Club News</h2>
+        <p>Latest updates from around the club.</p>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <!-- JS will render news cards -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-column">
+        <h3>Main Partners</h3>
+        <ul class="partner-list">
+          <li>City Bank</li>
+          <li>Urban Energy</li>
+          <li>ProFit Sportswear</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Follow Us</h3>
+        <ul class="social-list">
+          <li><a href="#" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">Instagram</a></li>
+          <li><a href="#" target="_blank">X (Twitter)</a></li>
+          <li><a href="#" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Players by Position</h3>
+        <div id="positionsList">
+          <!-- JS will render Goalkeepers/Defenders/Midfielders/Forwards -->
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Club Products</h3>
+        <ul class="products-list">
+          <li>Home Jersey 24/25</li>
+          <li>Away Jersey 24/25</li>
+          <li>Scarves & Caps</li>
+          <li>Training Kits</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom" id="history">
+      <div class="history">
+        <h3>About Lions FC</h3>
+        <p>
+          Founded in 1924, Lions FC has grown from a small local team into one of the
+          most decorated clubs in the country. With a passionate fanbase, a historic
+          stadium, and a commitment to developing youth talent, the club continues
+          to write new chapters of success every season.
+        </p>
+      </div>
+      <p class="copyright">
+        © <span id="year"></span> Lions FC. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+    <!-- TICKET MODAL -->
+    <div id="ticketModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" id="closeModal">&times;</span>
+
+        <h2 class="modal-title">Choose Your Ticket</h2>
+
+        <div class="tickets-grid">
+        
+        <!-- VIP Ticket -->
+        <div class="ticket-card vip">
+            <h3>VIP Ticket</h3>
+            <p>Best seats near the field</p>
+            <p class="price">$120</p>
+            <button class="btn primary">Buy VIP</button>
+        </div>
+
+        <!-- Normal Ticket -->
+        <div class="ticket-card normal">
+            <h3>Normal Ticket</h3>
+            <p>Central stadium seats</p>
+            <p class="price">$60</p>
+            <button class="btn primary">Buy Normal</button>
+        </div>
+
+        <!-- Cheap Ticket -->
+        <div class="ticket-card cheap">
+            <h3>Cheap Ticket</h3>
+            <p>Far upper seats</p>
+            <p class="price">$25</p>
+            <button class="btn primary">Buy Cheap</button>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+    <script src="/sandbox.js"></script>
+</body>
+</html>
